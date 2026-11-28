@@ -1,0 +1,74 @@
+#include<iostream>
+using namespace std;
+struct Node{
+	int data;
+	Node* next;
+	Node* prev;
+};
+Node* front ,*rear;
+void push_front(int element){
+	Node* p=new Node;
+	p->data=element;
+	p->prev=nullptr;
+	p->next=front;
+	if(front==nullptr){
+		front=rear=p;
+		return;
+	}
+	front->prev=p;
+	front=p;
+}
+void push_back(int x){
+	Node* p=new Node;
+	p->data=x;
+	p->next=nullptr;
+	p->prev=rear;
+	if(rear==nullptr){
+		rear=front=p;
+		return;
+	}
+	rear->next=p;
+	rear=p;
+}
+int delete_front(){
+	Node* temp=front;
+	int val=temp->data;
+	front=front->next;
+	if(front==nullptr){
+		rear=nullptr;
+	}
+	else{
+	
+	front->prev=nullptr;}
+	delete temp;
+	return val;
+}
+int delete_rear(){
+	Node* temp=rear;
+	int val=temp->data;
+	rear=rear->prev;
+	if(rear==nullptr){
+		front=nullptr;
+	}else{
+	
+	rear->next=nullptr;}
+	delete temp;
+	return val;
+}
+void display(){
+	Node* temp=front;
+	while(temp!=nullptr){
+		cout<<temp->data<<" ";
+		temp=temp->next;
+	}
+}
+int main(){
+	push_front(10);
+	push_back(20);
+	push_front(5);
+	display();
+	cout<< delete_front() << endl;
+	cout<< delete_rear() << endl;
+	display();
+	return 0;
+}
