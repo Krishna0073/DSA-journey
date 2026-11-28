@@ -1,588 +1,196 @@
-🚀 DSA Journey — Day 37
-My daily Data Structures & Algorithms (DSA) practice repository for strengthening C++ fundamentals, improving problem-solving skills, and preparing for coding interviews.
-
-📌 Current Topic: Priority Queue Using Linked List
-
-Language: C++
-
-Category: Data Structures & Algorithms
-
-Current Progress: Day 37
-
-🧠 What This Repository Is About
-This repository contains my ongoing DSA practice in C++.
-I am using it to learn concepts step by step, implement them from scratch, practice different operations, and improve my understanding of pointers, data structures, algorithms, and problem-solving.
-
-The journey currently includes:
-
-- C++ fundamentals
-
-- Arrays
-
-- Searching
-
-- Sorting
-
-- Linked Lists
-
-- Pointers
-
-- Double Pointers
-
-- Stack
-
-- Queue
-
-- Priority Queue
-
-- Logic-building problems
-
-- Time complexity
-
-📚 Topics Practiced
-
-🔗 Linked List
-
-- Node creation
-
-- Linked List traversal
-
-- Insertion
-
-- Deletion
-
-- Single Linked List
-
-- Doubly Linked List
-
-- Double pointers
-
-- Reversing a Linked List
-
-- Removing duplicates
-
-- Linked List operations
-
-- Linked List problem solving
-
-🥞 Stack
-
-- Stack basics
-
-- Stack using Linked List
-
-- push()
-
-- pop()
-
-- peek()
-
-- Checking whether Stack is empty
-
-- Displaying Stack elements
-
-- Counting elements
-
-- Finding maximum element
-
-- Searching elements
-
-- Reversing a Stack
-
-- Pointer-based Stack operations
-
-Stack Concept
-
-A Stack follows:
-
-LIFO
-
-Last In → First Out
-
-Example:
-
-TOP
-
- ↓
-4
-
-0
-
-30
-
-20
-
-10
-
-If pop() is performed, 40 is removed first.
-
-🚶 Queue
-
-- Queue using Array
-
-- Queue using Linked List
-
-- Queue insertion
-
-- Queue deletion
-
-- Front and Rear pointers
-
-- Queue traversal
-
-- Understanding FIFO
-
-Queue Concept
-
-A Queue follows:
-
-FIFO
-
-First In → First Out
-
-⭐ Priority Queue
-
-- Priority Queue using Array
-
-- Priority Queue using Linked List
-
-- Priority-based insertion
-
-- Maintaining sorted order
-
-- Pointer traversal
-
-- Node connections
-
-- Dynamic memory allocation
-
-Priority Queue Concept
-
-A Priority Queue processes elements according to their priority instead of simply following normal FIFO order.
-
-Example:
-
-5 → 10 → 20 → 30
-
-If smaller values have higher priority:
-
-
-5 = Highest Priority
-
-30 = Lowest Priority
-
-🔍 Searching
-
-The repository contains practice for searching algorithms, including:
-
-- Binary Search
-
-🔄 Sorting
-
-Sorting algorithms practiced include:
-
-- Bubble Sort
-
-- Insertion Sort
-
-- Merge Sort
-
-- Selection Sort
-
-
-🧩 Logic Building
-
-Additional practice includes:
-
-- Basic logic problems
-
-- Two Sum
-
-- Character/array practice
-
-
-- General programming practice
-
-
-⏱️ Time Complexity
-
-I am also practicing analysis of algorithm efficiency using:
-
-- Time Complexity
-
-- Big-O notation
-
-- Understanding how operations scale with input size
-
-🗂️ Repository Files
-
-The repository currently contains the following practice files/programs:
-
-🔗 Linked List
-
-- single linked list.cpp
-
-- single linked list practice.cpp
-
-- single linked list question.cpp
-
-- operations on double linked list
-
-
-- reverse linked list.cpp
-
-- remove duplicate.cpp
-
-- LinkedList1.cpp
-
-- linked list DoublePointer.cpp
-
-- Add two Numbers
-
-- Insertion and deletion.cpp
-🥞 Stack
-
-- Stackbasic.cpp
-
-- Stack using LL.cpp
-
-- Stack_Practice_Linked_List
-🚶 Queue
-
-- Queue using array.cpp
-
-- Queue using linked list.cpp
-
-⭐ Priority Queue
-
-- Priority_queue_using_array.cpp
-
-- Priority_queue_using_Linked_List.cpp
-
-🔍 Searching
-
-- binary search.cpp
-
-🔄 Sorting
-
-- bubble sort.cpp
-
-- insertion sort.cpp
-
-- mergesort.cpp
-
-- selection sort.cpp
-
-🧠 Logic Building / Practice
-
-- basic logic practice.cpp
-
-- practice11.cpp
-
-- charrray.cpp
-
-- two sum.cpp
-
-⏱️ Complexity
-
-- Time complexity day2
-
-📈 DSA Learning Progress
-
-C++ Fundamentals
-
-       ↓
-Arrays
-
-
-       ↓
-Searchi
-ng
-
-       ↓
-Sorting
-
-
-       ↓
-Linked 
-List Basics
-
-       ↓
-Node Cr
-eation
-
-       ↓
-Travers
-al
-
-       ↓
-Inserti
-on
-
-       ↓
-Deletio
-
-n
-
-       ↓
-Doubly 
-Linked List
-
-       ↓
-Reverse
-Linked List
-
-       ↓
-Remove Duplicates
-       
-       
-       ↓
-Pointer
-s
-
-       ↓
-Double Pointers
-       
-       ↓
-Stack
-
-
-       ↓
-
-
-Stack Using Linked List
-
-       ↓
-Queue U
-sing Array
-       ↓
-
-
-Queue Using Linked List
-       ↓
-
-
-Priority Queue
-
-       ↓
-Priorit
-y Queue Using Array
-
-       ↓
-Priorit
-y Queue Using Linked List
-
-       ↓
-More DS
-A Problems 🚀
-
-🧠 Important Pointer Patterns
-
-One of the major parts of my DSA journey is understanding pointers and Linked Lists.
-
-A common traversal pattern is:
-
-Node* temp=head;
-
-
-
-while(temp!=nullptr){
-
-    temp=temp->next;
+# 🚀 DSA Journey
+
+My daily **Data Structures & Algorithms** practice in **C++** — built from scratch, one concept at a time, to strengthen fundamentals and prepare for coding interviews.
+
+![Language](https://img.shields.io/badge/Language-C++-00599C?logo=c%2B%2B&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-DSA-success)
+![Commits](https://img.shields.io/badge/Commits-60+-blue)
+![Status](https://img.shields.io/badge/Status-Actively%20Learning-orange)
+
+---
+
+## 📌 Current Focus
+
+**Trees** — Binary Tree, Binary Search Tree (BST), insertion and all traversals — after completing Linked Lists, Stack, Queue, Deque and Priority Queue.
+
+---
+
+## 🧠 About This Repository
+
+I implement every data structure myself (no shortcuts first), dry-run it on paper, test edge cases, and only then compare with the STL version. The goal is to **understand the logic**, not memorize code.
+
+**Approach for every problem:**
+
+```
+Understand → Identify → Build Logic → Code → Dry Run → Test Edge Cases → Debug → Analyze Complexity → Improve
+```
+
+---
+
+## 🗂️ Repository Contents
+
+### 🔗 Linked List
+| Topic | File |
+|---|---|
+| Singly linked list | [single linked list.cpp](./single%20linked%20list.cpp), [operations on single linked list](./operations%20on%20single%20linked%20list) |
+| Practice / questions | [single linked list practice.cpp](./single%20linked%20list%20practice.cpp), [single linked lis questiont.cpp](./single%20linked%20lis%20questiont.cpp) |
+| Doubly linked list | [doublylinkedlist.cpp](./doublylinkedlist.cpp), [operations on double linked list](./operations%20on%20double%20linked%20list) |
+| Insertion & deletion | [Insertion and deletion.cpp](./Insertion%20and%20deletion.cpp) |
+| Dynamic allocation | [linked list dynamically](./linked%20list%20dynamically), [Linkedlist1.cpp](./Linkedlist1.cpp) |
+| Double pointers | [LinkedList_DoublePointer.cpp](./LinkedList_DoublePointer.cpp) |
+| Reverse a list | [reverse linked list.cpp](./reverse%20linked%20list.cpp) |
+| Remove duplicates | [remove duplicate.cpp](./remove%20duplicate.cpp) |
+| Change order | [changeOrderlinkedlist.cpp](./changeOrderlinkedlist.cpp) |
+| Merge sorted lists | [mergesorted.cpp](./mergesorted.cpp), [linkedlist-leetcode-merge-list](./linkedlist-leetcode-merge-list) |
+| Add two numbers | [Add two Numbers](./Add%20two%20Numbers) |
+| Palindrome check (LeetCode) | [Leetcode_problem_palindromcheck_linkedlist](./Leetcode_problem_palindromcheck_linkedlist) |
+
+### 🥞 Stack
+| Topic | File |
+|---|---|
+| Using array | [stack with array](./stack%20with%20array) |
+| Using linked list | [Stack using LL.cpp](./Stack%20using%20LL.cpp), [Stack_Practice_linked_list](./Stack_Practice_linked_list) |
+| Basics | [Stack.basic.cpp](./Stack.basic.cpp) |
+| Using STL | [stl stack](./stl%20stack), [stack using stl list](./stack%20using%20stl%20list) |
+| Using two queues | [stack using two queue](./stack%20using%20two%20queue) |
+| Infix → Postfix | [Infix form to Postfix form](./Infix%20form%20to%20Postfix%20form) |
+
+### 🚶 Queue & Deque
+| Topic | File |
+|---|---|
+| Using array | [Queue using array.cpp](./Queue%20using%20array.cpp), [queue operations through Arrays](./queue%20operations%20through%20Arrays) |
+| Using linked list | [Queue using Linked list.cpp](./Queue%20using%20Linked%20list.cpp) |
+| Queue operations | [queue operations](./queue%20operations) |
+| Deque | [deque](./deque) |
+
+### ⭐ Priority Queue
+- [Priority_queue_using_array.cpp](./Priority_queue_using_array.cpp)
+- [Priority_queue_using_Linked_List.cpp](./Priority_queue_using_Linked_List.cpp)
+
+### 🌳 Trees
+- [binary tree](./binary%20tree)
+- [Binary search tree](./Binary%20search%20tree)
+- [trees insertion and preorder travesal](./trees%20insertion%20and%20preorder%20travesal)
+- [all tree traversal](./all%20tree%20traversal)
+
+### 🔍 Searching & 🔄 Sorting
+- Searching: [binary search.cpp](./binary%20search.cpp)
+- Sorting: [bubble sort.cpp](./bubble%20sort.cpp), [insertion sort.cpp](./insertion%20sort.cpp), [selection sort.cpp](./selection%20sort.cpp)
+
+### 🧩 Logic Building & Complexity
+- [basicLogic practice.cpp](./basicLogic%20practice.cpp), [practice11.cpp](./practice11.cpp), [ch array.cpp](./ch%20array.cpp), [two sum.cpp](./two%20sum.cpp)
+- [Time_complexity day2](./Time_complexity%20day2)
+
+---
+
+## 📈 Learning Roadmap
+
+```
+C++ Fundamentals ✅
+      ↓
+Arrays ✅ → Searching ✅ → Sorting ✅
+      ↓
+Pointers & Double Pointers ✅
+      ↓
+Linked Lists (Single, Doubly) ✅
+      ↓
+Stack (Array, LL, STL, Two Queues) ✅ → Infix to Postfix ✅
+      ↓
+Queue (Array, LL) ✅ → Deque ✅
+      ↓
+Priority Queue (Array, LL) ✅
+      ↓
+Trees (Binary Tree, BST, Traversals) 🚀
+      ↓
+Heaps, Graphs, Recursion & Backtracking, Dynamic Programming 🔜
+```
+
+---
+
+## 🧠 Key Patterns
+
+**Linked list traversal**
+```cpp
+Node* temp = head;
+while (temp != nullptr) {
+    // use temp->data
+    temp = temp->next;
 }
+```
 
+**Insert after a node**
+```cpp
+newnode->next = temp->next;
+temp->next = newnode;
+```
 
-Here:
+**Reverse a linked list (three pointers)**
+```cpp
+Node *prev = nullptr, *curr = head, *next = nullptr;
+while (curr != nullptr) {
+    next = curr->next;
+    curr->next = prev;
+    prev = curr;
+    curr = next;
+}
+head = prev;
+```
 
-temp
- ↓
+**Tree traversal (recursive)**
+```cpp
+void inorder(Node* root) {
+    if (root == nullptr) return;
+    inorder(root->left);
+    cout << root->data << " ";
+    inorder(root->right);
+}
+```
 
+---
 
-Current Node
-temp->data
+## 📊 Complexity Cheat Sheet
 
- 
- ↓
-Value stored in current node
+| Structure | Operation | Time |
+|---|---|---|
+| Stack (LL) | push / pop / peek / isEmpty | O(1) |
+| Stack (LL) | display / count / max / search / reverse | O(n) |
+| Queue (LL) | enqueue / dequeue | O(1) |
+| Priority Queue (sorted LL) | insert | O(n) |
+| Priority Queue (sorted LL) | delete highest / peek | O(1) |
+| BST | search / insert (average) | O(log n) |
+| BST | search / insert (worst, skewed) | O(n) |
+| Binary Search | search | O(log n) |
+| Bubble / Insertion / Selection Sort | sort | O(n²) |
+| Merge Sort | sort | O(n log n) |
 
-temp->next
+**Queue vs Priority Queue**
 
- ↓
-Address of the next node
+| Feature | Queue | Priority Queue |
+|---|---|---|
+| Rule | FIFO | Highest priority first |
+| Order | Insertion order | Priority order |
+| Real-life example | Waiting line | Emergency service |
 
+---
 
-Another important Linked List insertion pattern is:
+## 🛠️ Tech Stack
 
-newnode->next=temp->next;
+- **Language:** C++
+- **Editor:** VS Code
+- **Version Control:** Git & GitHub
 
-temp->next=newnode;
+---
 
-Understanding these pointer movements is an important part of my DSA practice.
+## 👨‍💻 About Me
 
-🧪 My Problem-Solving Approach
+**Krishna Sharma** — B.Tech CSE (AI/ML) student.
 
-For every new DSA problem, I try to follow:
+I'm building strong fundamentals in Data Structures, Algorithms, Problem Solving and C++, with the goal of Competitive Programming and Coding Interviews.
 
-Understand
+---
 
-    ↓
-Identify
+## ⭐ Motto
 
-    ↓
-Write Syntax
-    ↓
-Build Logic
-    ↓
-Code
-    ↓
-Dry Run
-    ↓
-Test Edge Cases
-    ↓
-Debug
-    ↓
-Analyze Complexity
-    ↓
-Improve
-Daily Practice Pattern
-Learn → Code → Test → Dry Run → Debug → Improve
+> Understand the logic. Practice the pattern. Dry run the code. Solve the problem.
 
-📊 Complexity of Common Operations
-Stack Using Linked List
-Operation	Time Complexity
-push()	O(1)
-pop()	O(1)
-peek()	O(1)
-isEmpty()	O(1)
-display()	O(n)
-count()	O(n)
-maximum()	O(n)
-search()	O(n)
-reverse()	O(n)
-
-
-Priority Queue Using Linked List
-Operation	Time Complexity
-Insert	O(n)
-Delete highest priority	O(1)
-Peek	O(1)
-Display	O(n)
-Search	O(n)
-
-
-⚖️ Queue vs Priority Queue
-Feature	Queue	Priority Queue
-Processing	FIFO	Priority based
-Main rule	First In → First Out	Highest priority first
-Ordering	Insertion order	Priority order
-Example	Normal waiting line	Emergency service
-
-
-📝 Current Day — Day 37
-Priority Queue Using Linked List
-The current focus is implementing a Priority Queue using a Linked List.
-The main concepts being practiced are:
-Node Creation
-      ↓
-Linked List
-      ↓
-Priority Comparison
-      ↓
-Priority-Based Insertion
-      ↓
-Pointer Traversal
-      ↓
-Node Connections
-      ↓
-Dynamic Memory
-      ↓
-Edge Cases
-      ↓
-Complexity Analysis
-The main goal is not only to make the code work, but to understand why each pointer and operation is required.
-🔥 Key Takeaways
-Node* → stores the address of a node
-
-temp → used for traversal
-
-temp->data → current node's value
-
-temp->next → address of the next node
-
-new → dynamically creates a node
-
-delete → releases dynamically allocated memory
-
-top → points to the top of a Linked List Stack
-
-Priority Queue → processes elements according to priority
-
-Linked List → provides dynamic node-based storage
-🗓️ Journey So Far
-Day 1+
-  ↓
-C++ Fundamentals
-  ↓
-Arrays
-  ↓
-Searching
-  ↓
-Sorting
-  ↓
-Linked Lists
-  ↓
-Pointers
-  ↓
-Double Pointers
-  ↓
-Stack
-  ↓
-Queue
-  ↓
-Priority Queue
-  ↓
-Day 37 🚀
-This repository is continuously updated as I learn and practice new DSA concepts.
-🛠️ Technologies
-- Language: C++
-- Editor: VS Code
-- Version Control: Git
-- Platform: GitHub
-👨‍💻 About Me
-Krishna Sharma
-B.Tech CSE (AI/ML) Student
-I am using this repository to strengthen my C++ fundamentals, practice Data Structures & Algorithms, and develop better problem-solving skills.
-🎯 Goals
-My goal is to gradually build strong fundamentals in:
-- Data Structures
-- Algorithms
-- Problem Solving
-- C++
-- Competitive Programming
-- Coding Interviews
-I want to focus on understanding the logic behind a solution, rather than simply memorizing code.
-⭐ Final Goal
-Understand the logic. Practice the pattern. Dry run the code. Solve the problem.
-
-This repository represents my ongoing journey from C++ fundamentals to strong DSA and problem-solving skills.
-🚀 Current Status
-C++ Fundamentals       ✅
-Arrays                 ✅
-Searching              ✅
-Sorting                ✅
-Linked Lists           ✅
-Pointers               ✅
-Double Pointers        ✅
-Stack                  ✅
-Queue                  ✅
-Priority Queue         🚀
-More DSA Problems      🔜
-💪 Keep Coding
-Learn.
-Practice.
-Fail.
-Debug.
-Understand.
-Improve.
-Repeat.
-Day 37 — Still building. 🚀
+**Learn → Practice → Fail → Debug → Understand → Improve → Repeat** 🔁
