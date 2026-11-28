@@ -1,0 +1,155 @@
+#include<iostream>
+#include<alloc.h>
+#include<conio.h>
+struct queue
+{
+int no;
+struct queue *next;
+};
+
+class que{
+queue *start;
+public: void add();
+int del();
+void traverse();
+que(){
+start=NULL;
+}
+};
+void main()
+{
+int value,ch;
+char choice;
+clrscr();
+que q;
+do
+{
+//clrscr();
+cout<<endl<<"----1. add"<<endl;
+cout<<"----2. delete"<<endl;
+cout<<"----3. traverse"<<endl;
+cout<<"----4. exit"<<endl;
+cout<<"Enter your choice ";
+cin>>ch;
+switch(ch)
+{
+case 1: q.add();
+break;
+case 2: value=q.del();32
+ cout<<endl<<"the deleted element is "<<value;
+break;
+case 3: q.traverse();
+break;
+
+case 4: return;
+default : cout<<endl<<"wrong choice";
+};
+}
+while(choice!=4);
+cin>>choice;
+}
+void que::add()
+{
+struct queue *p,*temp;
+temp=start;
+p=new(struct queue);
+cout<<"Enter the data ";
+cin>>p->no;
+p->next=NULL;
+if(start==NULL)
+{
+start=p;
+}
+else
+{
+while(temp->next!=NULL)
+{
+temp=temp->next;
+}
+temp->next=p;
+}
+}
+int que::del()
+{
+struct queue *temp;
+int value;
+if(start==NULL)
+{
+cout<<endl<<"queue is empty";
+getch();
+return(0);
+}
+else
+{
+temp=start;
+value=temp->no;
+start=start->next;
+delete(temp);
+}
+return(value);
+}
+void que::traverse()
+{
+struct queue *temp;
+temp=start;
+while(temp->next!=NULL)
+{
+cout<<endl<<"no= "<<temp->no;
+temp=temp->next;
+}
+cout<<endl<<"no="<<temp->no;
+getch();
+}
+/*
+The output of the above program is:
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 1
+Enter the data 12
+
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 1
+Enter the data 23
+
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 1
+Enter the data 45
+
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+
+Enter your choice 3
+
+no= 12
+no= 23
+no=45
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 2
+
+the deleted element is 12
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 3
+
+no= 23
+no=45
+----1. add
+----2. delete
+----3. traverse
+----4. exit
+Enter your choice 4*/
