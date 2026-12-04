@@ -1,0 +1,163 @@
+#include<iostream>
+#include<stdlib.h>
+using namespace std;
+struct node
+{
+    int info;
+    struct node *left,*right;
+};
+typedef struct node NODE;
+NODE *head=NULL;
+
+class cirlink
+{
+public:
+    void insert_cir();
+void insert_cir_end();
+void dele_beg();
+void dele_end();
+void display();
+};
+
+void cirlink::insert_cir()
+{
+    NODE *ptr,*temp;
+    int item;
+    ptr=new(NODE);
+    cout<<"\nEnter the Number:";
+    cin>>item;
+    ptr->info=item;
+    if(head==NULL)
+    {
+        head=ptr;
+        ptr->right=head;
+        ptr->left=head;
+    }
+    else
+    {
+        temp=head;
+        while(temp->right!=head)
+        {
+            temp=temp->right;
+        }
+        temp->right=ptr;
+        ptr->left=temp;
+        ptr->right=head;
+        head->left=ptr;
+        head=ptr;
+    }
+}
+void cirlink::insert_cir_end()
+{
+    NODE *ptr,*temp;
+    int item;
+    ptr=new(NODE);
+    cout<<"\nEnter the Number:";
+    cin>>item;
+    ptr->info=item;
+    if(head==NULL)
+    {
+        head=ptr;
+        ptr->right=head;
+        ptr->left=head;
+    }
+    else
+    {
+        temp=head;
+        while(temp->right!=head)
+        {
+            temp=temp->right;
+        }
+        temp->right=ptr;
+        ptr->left=temp;
+        ptr->right=head;
+        head->left=ptr;
+    }
+}
+
+void cirlink::dele_beg()
+{
+    NODE *temp;
+    if(head==NULL)
+    {
+        cout<<"\nQueue is Empty"<<endl;
+    }
+    else
+    {
+        temp=head;
+        cout<<"\nDeleted Element:"<<temp->info<<endl;
+        head->right=temp->right;
+        temp->right->left=head;
+        delete(temp);
+    }
+}
+
+void cirlink::dele_end()
+{
+    NODE *temp;
+    if(head==NULL)
+    {
+        cout<<"\nQueue is Empty"<<endl;
+    }
+    else
+    {
+        temp=head->left;
+        cout<<"\nDeleted Element:"<<temp->info<<endl;
+        head->left=temp->left;
+        delete(temp);
+    }
+}
+void cirlink::display()
+{
+    NODE *temp;
+    temp=head;
+    if(head==NULL)
+    {
+        cout<<"\nQueue is Empty"<<endl;
+    }
+    else
+    {
+        while(temp->right!=head)
+        {
+            cout<<temp->info<<"\t";
+            temp=temp->right;
+        }
+        cout<<temp->info<<endl;
+    }
+}
+main()
+{
+    int choice;
+    cirlink c1;
+    do
+    {
+        cout<<"1.Insert at the beginning of the link list"<<endl;
+        cout<<"2.Insert at the end of the link list"<<endl;
+        cout<<"3.Delete at the beginning of the link list"<<endl;
+        cout<<"4.Delete at the end of the link list"<<endl;
+        cout<<"5.Display"<<endl;
+        cout<<"6.Exit"<<endl;
+        cout<<"Enter your Choice:";
+        cin>>choice;
+        switch(choice)
+        {
+            case 1:
+                c1.insert_cir();
+                break;
+            case 2:
+                c1.insert_cir_end();
+                break;
+            case 3:
+                c1.dele_beg();
+                break;
+            case 4:
+                c1.dele_end();
+                break;
+            case 5:
+                c1.display();
+                break;
+            case 6:
+                exit(0);
+        }
+    }while(choice!=6);
+}
