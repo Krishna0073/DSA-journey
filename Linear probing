@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+
+int main() {
+
+    int table[7] = {-1,-1,-1,-1,-1,-1,-1};
+    int m = 7;
+
+    int a[] = {10,20,15,22,17};
+
+    for(int i = 0; i < 5; i++) {
+
+        int key = a[i];
+        int index = key % m;
+
+        while(table[index] != -1) {
+            index = (index + 1) % m;
+        }
+
+        table[index] = key;
+    }
+
+    for(int i = 0; i < m; i++) {
+        cout << i << " : " << table[i] << endl;
+    }
+
+    return 0;
+}
