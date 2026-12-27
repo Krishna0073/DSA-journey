@@ -1,0 +1,47 @@
+#include<iostream>
+#include<vector>
+#include<list>
+using namespace std;
+
+class HashTable {
+    int size;
+    vector<list<int>> table;
+
+public:
+    HashTable(int s) {
+        size = s;
+        table.resize(size);
+    }
+
+    void insert(int key) {
+        int index = key % size;
+        table[index].push_back(key);
+    }
+
+    void display() {
+        for(int i = 0; i < size; i++) {
+            cout << i << " : ";
+
+            for(int x : table[i]) {
+                cout << x << " -> ";
+            }
+
+            cout << "NULL" << endl;
+        }
+    }
+};
+
+int main() {
+
+    HashTable h(7);
+
+    h.insert(10);
+    h.insert(20);
+    h.insert(15);
+    h.insert(22);
+    h.insert(17);
+
+    h.display();
+
+    return 0;
+}
